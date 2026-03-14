@@ -1,0 +1,3566 @@
+{
+  "version": "0.4",
+  "title": "Agence Prestige Immobilier — Accueil",
+  "type": "page",
+  "content": [
+    {
+      "id": "sec_hero",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "hero",
+        "stretch_section": "section-stretched",
+        "layout": "full_width",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "col_hero",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "wdg_slides",
+              "elType": "widget",
+              "widgetType": "slides",
+              "settings": {
+                "slides": [
+                  {
+                    "_id": "slide_1",
+                    "heading": "Votre bien immobilier d’exception à [Ville]",
+                    "description": "Experts depuis 15 ans, nous vous accompagnons dans chaque étape de votre projet immobilier.",
+                    "button_text": "Découvrir nos biens",
+                    "button_url": {
+                      "url": "#biens",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "button2_text": "Estimer gratuitement",
+                    "button2_url": {
+                      "url": "#estimation",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "background_color": "#1A2E4A",
+                    "background_image": {
+                      "url": "",
+                      "id": "",
+                      "alt": "Villa de prestige à vendre à [Ville] — Agence Prestige Immobilier"
+                    },
+                    "background_overlay_color": "rgba(26,46,74,0.65)",
+                    "content_position": "middle",
+                    "text_align": "center"
+                  },
+                  {
+                    "_id": "slide_2",
+                    "heading": "Des appartements et maisons de prestige à [Ville]",
+                    "description": "Une sélection exclusive de biens rares pour réaliser votre rêve immobilier dans les meilleures conditions.",
+                    "button_text": "Voir nos annonces",
+                    "button_url": {
+                      "url": "#biens",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "button2_text": "Estimer gratuitement",
+                    "button2_url": {
+                      "url": "#estimation",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "background_color": "#1A2E4A",
+                    "background_image": {
+                      "url": "",
+                      "id": "",
+                      "alt": "Appartement de luxe vue panoramique à [Ville] — Agence Prestige Immobilier"
+                    },
+                    "background_overlay_color": "rgba(26,46,74,0.65)",
+                    "content_position": "middle",
+                    "text_align": "center"
+                  },
+                  {
+                    "_id": "slide_3",
+                    "heading": "Vendez votre bien immobilier au meilleur prix à [Ville]",
+                    "description": "Notre expertise locale et notre réseau d’acheteurs qualifiés vous garantissent une vente rapide et sereine.",
+                    "button_text": "Estimation gratuite",
+                    "button_url": {
+                      "url": "#estimation",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "button2_text": "Nous contacter",
+                    "button2_url": {
+                      "url": "#contact",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "background_color": "#1A2E4A",
+                    "background_image": {
+                      "url": "",
+                      "id": "",
+                      "alt": "Maison familiale avec jardin à vendre [Ville] — Agence Prestige Immobilier"
+                    },
+                    "background_overlay_color": "rgba(26,46,74,0.65)",
+                    "content_position": "middle",
+                    "text_align": "center"
+                  }
+                ],
+                "navigation": "both",
+                "autoplay": "yes",
+                "pause_on_hover": "yes",
+                "infinite": "yes",
+                "effect": "slide",
+                "speed": 600,
+                "autoplay_speed": 5500,
+                "min_height": {
+                  "unit": "vh",
+                  "size": 100
+                },
+                "heading_typography_typography": "custom",
+                "heading_typography_font_family": "Playfair Display",
+                "heading_typography_font_size": {
+                  "unit": "px",
+                  "size": 62
+                },
+                "heading_typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 44
+                },
+                "heading_typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "heading_typography_font_weight": "700",
+                "heading_color": "#FFFFFF",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 19
+                },
+                "description_typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "description_typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "description_color": "rgba(255,255,255,0.92)",
+                "button_typography_font_family": "Inter",
+                "button_typography_font_weight": "600",
+                "button_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "button_background_color": "#C9A96E",
+                "button_color": "#1A2E4A",
+                "button_border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "button_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "36",
+                  "bottom": "15",
+                  "left": "36",
+                  "isLinked": false
+                },
+                "button2_background_color": "rgba(0,0,0,0)",
+                "button2_color": "#FFFFFF",
+                "button2_border_color": "#FFFFFF",
+                "button2_border_width": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": false
+                },
+                "button2_border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "button2_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "36",
+                  "bottom": "15",
+                  "left": "36",
+                  "isLinked": false
+                },
+                "button_hover_color": "#FFFFFF",
+                "button_hover_background_color": "#1A2E4A",
+                "button2_hover_color": "#C9A96E",
+                "button2_hover_border_color": "#C9A96E"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_stats",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "stats",
+        "background_background": "classic",
+        "background_color": "#1A2E4A",
+        "padding": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        },
+        "layout": "boxed"
+      },
+      "elements": [
+        {
+          "id": "000003e9",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null,
+            "border_right_width": {
+              "unit": "px",
+              "top": "0",
+              "right": "1",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "border_color": "rgba(201,169,110,0.3)"
+          },
+          "elements": [
+            {
+              "id": "000003ea",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 500,
+                "suffix": "+",
+                "title": "Biens vendus",
+                "number_color": "#C9A96E",
+                "title_color": "#FFFFFF",
+                "text_align": "center",
+                "number_typography_typography": "custom",
+                "number_typography_font_family": "Playfair Display",
+                "number_typography_font_size": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "number_typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "number_typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "number_typography_font_weight": "700",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "title_typography_font_weight": "400",
+                "title_typography_text_transform": "uppercase",
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 0
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "000003eb",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null,
+            "border_right_width": {
+              "unit": "px",
+              "top": "0",
+              "right": "1",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "border_color": "rgba(201,169,110,0.3)"
+          },
+          "elements": [
+            {
+              "id": "000003ec",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 15,
+                "suffix": " ans",
+                "title": "D’expérience",
+                "number_color": "#C9A96E",
+                "title_color": "#FFFFFF",
+                "text_align": "center",
+                "number_typography_typography": "custom",
+                "number_typography_font_family": "Playfair Display",
+                "number_typography_font_size": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "number_typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "number_typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "number_typography_font_weight": "700",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "title_typography_font_weight": "400",
+                "title_typography_text_transform": "uppercase",
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 100
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "000003ed",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null,
+            "border_right_width": {
+              "unit": "px",
+              "top": "0",
+              "right": "1",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "border_color": "rgba(201,169,110,0.3)"
+          },
+          "elements": [
+            {
+              "id": "000003ee",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 98,
+                "suffix": "%",
+                "title": "Clients satisfaits",
+                "number_color": "#C9A96E",
+                "title_color": "#FFFFFF",
+                "text_align": "center",
+                "number_typography_typography": "custom",
+                "number_typography_font_family": "Playfair Display",
+                "number_typography_font_size": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "number_typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "number_typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "number_typography_font_weight": "700",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "title_typography_font_weight": "400",
+                "title_typography_text_transform": "uppercase",
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 200
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "000003ef",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "000003f0",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 45,
+                "suffix": " j",
+                "title": "Délai moyen de vente",
+                "number_color": "#C9A96E",
+                "title_color": "#FFFFFF",
+                "text_align": "center",
+                "number_typography_typography": "custom",
+                "number_typography_font_family": "Playfair Display",
+                "number_typography_font_size": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "number_typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "number_typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "number_typography_font_weight": "700",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Inter",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "title_typography_font_weight": "400",
+                "title_typography_text_transform": "uppercase",
+                "title_typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 300
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_categories",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "categories",
+        "background_background": "classic",
+        "background_color": "#F7F5F2",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "layout": "boxed",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col_cat_full",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "00000409",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Explorez nos biens immobiliers",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A2E4A",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 34
+                },
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000040a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-family:Inter;font-size:17px;color:#2C2C2C;max-width:680px;margin:0 auto;\">Maisons, appartements, terrains et programmes neufs à [Ville] — trouvez le bien qui correspond exactement à votre projet de vie.</p>",
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000040b",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000040c",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "gap": "extended"
+              },
+              "elements": [
+                {
+                  "id": "000003f2",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 6,
+                      "blur": 24,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.08)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "000003f1",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Maisons à vendre à [Ville] — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003f3",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": {
+                        "space": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "space_mobile": {
+                          "unit": "px",
+                          "size": 8
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003f4",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Maisons",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "typography_font_weight": "700",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 0
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003f5",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align:center;font-family:Inter;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#C9A96E;\">24 biens disponibles</p>",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 50
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003f6",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": {
+                        "space": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "space_mobile": {
+                          "unit": "px",
+                          "size": 12
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "000003f8",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 6,
+                      "blur": 24,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.08)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "000003f7",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Appartements à vendre à [Ville] — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 100,
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003f9",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": {
+                        "space": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "space_mobile": {
+                          "unit": "px",
+                          "size": 8
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003fa",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Studios & Appartements",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "typography_font_weight": "700",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 100
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003fb",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align:center;font-family:Inter;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#C9A96E;\">38 biens disponibles</p>",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 150
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003fc",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": {
+                        "space": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "space_mobile": {
+                          "unit": "px",
+                          "size": 12
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "000003fe",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 6,
+                      "blur": 24,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.08)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "000003fd",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Maisons avec piscine à vendre à [Ville] — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 200,
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "000003ff",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": {
+                        "space": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "space_mobile": {
+                          "unit": "px",
+                          "size": 8
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000400",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Avec Piscine",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "typography_font_weight": "700",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 200
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000401",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align:center;font-family:Inter;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#C9A96E;\">11 biens disponibles</p>",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 250
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000402",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": {
+                        "space": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "space_mobile": {
+                          "unit": "px",
+                          "size": 12
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "00000404",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 6,
+                      "blur": 24,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.08)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "00000403",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Programmes immobiliers neufs à [Ville]"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 300,
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000405",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": {
+                        "space": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "space_mobile": {
+                          "unit": "px",
+                          "size": 8
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000406",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Programmes Neufs",
+                        "header_size": "h3",
+                        "align": "center",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "typography_font_weight": "700",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 300
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000407",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"text-align:center;font-family:Inter;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#C9A96E;\">6 résidences</p>",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 350
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000408",
+                      "elType": "widget",
+                      "widgetType": "spacer",
+                      "settings": {
+                        "space": {
+                          "unit": "px",
+                          "size": 20
+                        },
+                        "space_mobile": {
+                          "unit": "px",
+                          "size": 12
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0000040d",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000040e",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Voir toutes les catégories",
+                "link": {
+                  "url": "#annonces",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "align": "center",
+                "background_color": "#C9A96E",
+                "button_text_color": "#1A2E4A",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "35",
+                  "bottom": "15",
+                  "left": "35",
+                  "isLinked": false
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_biens",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "biens",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "layout": "boxed",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col_biens_full",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "00000427",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Nos biens en exclusivité",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A2E4A",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "00000428",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-family:Inter;font-size:17px;color:#2C2C2C;max-width:620px;margin:0 auto;\">Découvrez notre sélection de biens immobiliers exceptionnels à [Ville], en vente exclusive et en priorité pour nos clients.</p>",
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "00000429",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000042a",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "gap": "extended"
+              },
+              "elements": [
+                {
+                  "id": "00000410",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 8,
+                      "blur": 30,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.10)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "0000040f",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Villa contemporaine avec piscine à vendre [Ville] — 495 000 € — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000411",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"display:inline-block;background:#C9A96E;color:#fff;font-family:Inter;font-size:11px;font-weight:700;letter-spacing:1.5px;padding:5px 14px;border-radius:4px;text-transform:uppercase;\">Exclusivité</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "16",
+                          "right": "20",
+                          "bottom": "4",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000412",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "495 000 €",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24
+                        },
+                        "typography_font_weight": "700",
+                        "padding": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "20",
+                          "bottom": "4",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000413",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Villa contemporaine avec piscine",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#2C2C2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 17
+                        },
+                        "typography_font_weight": "600",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "20",
+                          "bottom": "0",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000414",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:14px;color:rgba(44,44,44,0.60);\">Maison · [Ville] · 185 m² · 5 pièces</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "20",
+                          "bottom": "16",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000415",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "rgba(26,46,74,0.10)",
+                        "weight": {
+                          "unit": "px",
+                          "size": 1
+                        },
+                        "gap": {
+                          "unit": "px",
+                          "size": 16
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000416",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Voir le bien →",
+                        "link": {
+                          "url": "#annonces",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "align": "left",
+                        "background_color": "transparent",
+                        "button_text_color": "#1A2E4A",
+                        "border_border": "none",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "20",
+                          "bottom": "12",
+                          "left": "20",
+                          "isLinked": false
+                        },
+                        "hover_color": "#C9A96E",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 0
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "00000418",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 8,
+                      "blur": 30,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.10)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "00000417",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Appartement terrasse vue panoramique à vendre [Ville] — 272 000 € — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 150,
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000419",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"display:inline-block;background:#27AE60;color:#fff;font-family:Inter;font-size:11px;font-weight:700;letter-spacing:1.5px;padding:5px 14px;border-radius:4px;text-transform:uppercase;\">Nouveau</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "16",
+                          "right": "20",
+                          "bottom": "4",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000041a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "272 000 €",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24
+                        },
+                        "typography_font_weight": "700",
+                        "padding": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "20",
+                          "bottom": "4",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000041b",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Appartement terrasse vue panoramique",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#2C2C2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 17
+                        },
+                        "typography_font_weight": "600",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "20",
+                          "bottom": "0",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000041c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:14px;color:rgba(44,44,44,0.60);\">Appartement · [Ville] · 78 m² · 3 pièces</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "20",
+                          "bottom": "16",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000041d",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "rgba(26,46,74,0.10)",
+                        "weight": {
+                          "unit": "px",
+                          "size": 1
+                        },
+                        "gap": {
+                          "unit": "px",
+                          "size": 16
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000041e",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Voir le bien →",
+                        "link": {
+                          "url": "#annonces",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "align": "left",
+                        "background_color": "transparent",
+                        "button_text_color": "#1A2E4A",
+                        "border_border": "none",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "20",
+                          "bottom": "12",
+                          "left": "20",
+                          "isLinked": false
+                        },
+                        "hover_color": "#C9A96E",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 150
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "00000420",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 8,
+                      "blur": 30,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.10)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "0000041f",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Maison bourgeoise jardin arboré à vendre [Ville] — 389 000 € — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 300,
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000421",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"display:inline-block;background:#E07B54;color:#fff;font-family:Inter;font-size:11px;font-weight:700;letter-spacing:1.5px;padding:5px 14px;border-radius:4px;text-transform:uppercase;\">Coup de coeur</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "16",
+                          "right": "20",
+                          "bottom": "4",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000422",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "389 000 €",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24
+                        },
+                        "typography_font_weight": "700",
+                        "padding": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "20",
+                          "bottom": "4",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000423",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Maison bourgeoise jardin arboré",
+                        "header_size": "h4",
+                        "align": "left",
+                        "title_color": "#2C2C2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 17
+                        },
+                        "typography_font_weight": "600",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "20",
+                          "bottom": "0",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000424",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:14px;color:rgba(44,44,44,0.60);\">Maison · [Ville] · 142 m² · 4 pièces</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "4",
+                          "right": "20",
+                          "bottom": "16",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000425",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "rgba(26,46,74,0.10)",
+                        "weight": {
+                          "unit": "px",
+                          "size": 1
+                        },
+                        "gap": {
+                          "unit": "px",
+                          "size": 16
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000426",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Voir le bien →",
+                        "link": {
+                          "url": "#annonces",
+                          "is_external": false,
+                          "nofollow": false
+                        },
+                        "align": "left",
+                        "background_color": "transparent",
+                        "button_text_color": "#1A2E4A",
+                        "border_border": "none",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Inter",
+                        "typography_font_weight": "600",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "20",
+                          "bottom": "12",
+                          "left": "20",
+                          "isLinked": false
+                        },
+                        "hover_color": "#C9A96E",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 300
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0000042b",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000042c",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Voir toutes nos annonces",
+                "link": {
+                  "url": "#annonces",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "align": "center",
+                "background_color": "#C9A96E",
+                "button_text_color": "#1A2E4A",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "35",
+                  "bottom": "15",
+                  "left": "35",
+                  "isLinked": false
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_about",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "about",
+        "background_background": "classic",
+        "background_color": "#F7F5F2",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "layout": "boxed"
+      },
+      "elements": [
+        {
+          "id": "col_about_img",
+          "elType": "column",
+          "settings": {
+            "_column_size": 45,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "0000042d",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "",
+                  "id": "",
+                  "alt": "Agence immobilière de confiance à [Ville] — Agence Prestige Immobilier 15 ans d’expertise"
+                },
+                "caption_source": "none",
+                "_animation": "fadeInUp",
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": true
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "col_about_txt",
+          "elType": "column",
+          "settings": {
+            "_column_size": 55,
+            "_inline_size": null,
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "48",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "0000042e",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Une agence de confiance, à votre service depuis 15 ans",
+                "header_size": "h2",
+                "align": "left",
+                "title_color": "#1A2E4A",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000042f",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 10
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000430",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "fa-solid",
+                  "value": "fas fa-map-marker-alt"
+                },
+                "title_text": "Expertise locale exclusive",
+                "description_text": "Implantés à [Ville] depuis 15 ans, nos agents maîtrisent chaque quartier, chaque prix au m², chaque tendance du marché local. Cette connaissance terrain vous garantit une estimation juste et une vente dans les meilleures conditions.",
+                "title_size": "h4",
+                "icon_color": "#C9A96E",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "title_color": "#1A2E4A",
+                "description_color": "#2C2C2C",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Playfair Display",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "700",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "space_between": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 100
+              },
+              "elements": []
+            },
+            {
+              "id": "00000431",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 8
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 4
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000432",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "fa-solid",
+                  "value": "fas fa-handshake"
+                },
+                "title_text": "Accompagnement personnalisé de A à Z",
+                "description_text": "De la première estimation jusqu’à la signature chez le notaire, un seul interlocuteur dédié vous accompagne. Juridique, financement, déménagement : nous coordonnons tout pour vous.",
+                "title_size": "h4",
+                "icon_color": "#C9A96E",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "title_color": "#1A2E4A",
+                "description_color": "#2C2C2C",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Playfair Display",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "700",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "space_between": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 200
+              },
+              "elements": []
+            },
+            {
+              "id": "00000433",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 8
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 4
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000434",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "selected_icon": {
+                  "library": "fa-solid",
+                  "value": "fas fa-chart-line"
+                },
+                "title_text": "Estimation précise et gratuite",
+                "description_text": "Notre méthode d’évaluation combine analyse comparative du marché, visite physique et outils data en temps réel. Résultat : une estimation à ±2 % du prix marché, sans engagement, sous 48 h.",
+                "title_size": "h4",
+                "icon_color": "#C9A96E",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "title_color": "#1A2E4A",
+                "description_color": "#2C2C2C",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Playfair Display",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "title_typography_font_weight": "700",
+                "description_typography_typography": "custom",
+                "description_typography_font_family": "Inter",
+                "description_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "space_between": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 300
+              },
+              "elements": []
+            },
+            {
+              "id": "00000435",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 8
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 4
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000436",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 8
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000437",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Découvrir l’agence",
+                "link": {
+                  "url": "#agence",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "align": "left",
+                "background_color": "#C9A96E",
+                "button_text_color": "#1A2E4A",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "35",
+                  "bottom": "15",
+                  "left": "35",
+                  "isLinked": false
+                },
+                "_animation": "fadeInUp",
+                "_animation_delay": 400
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_temoignages",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "temoignages",
+        "background_background": "classic",
+        "background_color": "#1A2E4A",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "layout": "boxed",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col_testi_full",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "00000441",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Ils nous ont fait confiance",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "00000442",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-family:Inter;font-size:17px;color:rgba(255,255,255,0.78);max-width:580px;margin:0 auto;\">Plus de 500 familles ont choisi Prestige Immobilier pour leur projet immobilier à [Ville].</p>",
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "00000443",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000444",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "gap": "extended"
+              },
+              "elements": [
+                {
+                  "id": "00000438",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.05)",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": false
+                    },
+                    "border_color": "rgba(201,169,110,0.22)",
+                    "padding": {
+                      "unit": "px",
+                      "top": "36",
+                      "right": "28",
+                      "bottom": "36",
+                      "left": "28",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "00000439",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color:#C9A96E;font-size:22px;text-align:center;letter-spacing:4px;\">&#9733;&#9733;&#9733;&#9733;&#9733;</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000043a",
+                      "elType": "widget",
+                      "widgetType": "testimonial",
+                      "settings": {
+                        "testimonial_content": "« Nous avons vendu notre maison en seulement 37 jours. L’estimation était parfaite, la communication irréprochable. Notre conseiller a géré chaque détail avec un professionnalisme remarquable. Je recommande cette agence les yeux fermés à quiconque souhaite vendre dans les meilleures conditions. »",
+                        "testimonial_name": "Sophie & Marc D.",
+                        "testimonial_job": "Vente d’une maison 4 pièces · [Ville]",
+                        "testimonial_image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Photo client Sophie et Marc, vente maison [Ville] — Agence Prestige Immobilier"
+                        },
+                        "testimonial_image_size": "thumbnail",
+                        "alignment": "center",
+                        "testimonial_content_color": "#FFFFFF",
+                        "testimonial_name_color": "#C9A96E",
+                        "testimonial_job_color": "rgba(255,255,255,0.7)",
+                        "content_typography_typography": "custom",
+                        "content_typography_font_family": "Inter",
+                        "content_typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "content_typography_font_style": "italic",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 0
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0000043b",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.05)",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": false
+                    },
+                    "border_color": "rgba(201,169,110,0.22)",
+                    "padding": {
+                      "unit": "px",
+                      "top": "36",
+                      "right": "28",
+                      "bottom": "36",
+                      "left": "28",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "0000043c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color:#C9A96E;font-size:22px;text-align:center;letter-spacing:4px;\">&#9733;&#9733;&#9733;&#9733;&#9733;</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000043d",
+                      "elType": "widget",
+                      "widgetType": "testimonial",
+                      "settings": {
+                        "testimonial_content": "« Premier achat immobilier et franchement nous étions perdus. Notre conseillère a pris le temps de tout expliquer et de sélectionner les biens qui correspondaient vraiment à nos critères. En 3 visites, nous avions trouvé l’appartement idéal. »",
+                        "testimonial_name": "Thomas L.",
+                        "testimonial_job": "Achat d’un appartement T3 · Centre-[Ville]",
+                        "testimonial_image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Photo client Thomas L., achat appartement [Ville] — Agence Prestige Immobilier"
+                        },
+                        "testimonial_image_size": "thumbnail",
+                        "alignment": "center",
+                        "testimonial_content_color": "#FFFFFF",
+                        "testimonial_name_color": "#C9A96E",
+                        "testimonial_job_color": "rgba(255,255,255,0.7)",
+                        "content_typography_typography": "custom",
+                        "content_typography_font_family": "Inter",
+                        "content_typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "content_typography_font_style": "italic",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 150
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0000043e",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "rgba(255,255,255,0.05)",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": false
+                    },
+                    "border_color": "rgba(201,169,110,0.22)",
+                    "padding": {
+                      "unit": "px",
+                      "top": "36",
+                      "right": "28",
+                      "bottom": "36",
+                      "left": "28",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "0000043f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"color:#C9A96E;font-size:22px;text-align:center;letter-spacing:4px;\">&#9733;&#9733;&#9733;&#9733;&#9733;</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000440",
+                      "elType": "widget",
+                      "widgetType": "testimonial",
+                      "settings": {
+                        "testimonial_content": "« Nous avions une contrainte de temps serrée pour vendre avant d’acheter. L’agence a orchestré les deux transactions en parallèle avec une maîtrise impressionnante. Zéro stress, zéro mauvaise surprise. Leur réseau d’acheteurs qualifiés est un vrai avantage. »",
+                        "testimonial_name": "Isabelle & Pierre M.",
+                        "testimonial_job": "Vente + Achat simultanés · [Ville]",
+                        "testimonial_image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Photo client Isabelle et Pierre, double transaction [Ville] — Agence Prestige Immobilier"
+                        },
+                        "testimonial_image_size": "thumbnail",
+                        "alignment": "center",
+                        "testimonial_content_color": "#FFFFFF",
+                        "testimonial_name_color": "#C9A96E",
+                        "testimonial_job_color": "rgba(255,255,255,0.7)",
+                        "content_typography_typography": "custom",
+                        "content_typography_font_family": "Inter",
+                        "content_typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "content_typography_font_style": "italic",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 300
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_blog",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "blog",
+        "background_background": "classic",
+        "background_color": "#F7F5F2",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0",
+          "isLinked": false
+        },
+        "layout": "boxed",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col_blog_full",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "0000045a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Nos conseils immobiliers",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#1A2E4A",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 42
+                },
+                "typography_font_weight": "700",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000045b",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-family:Inter;font-size:17px;color:#2C2C2C;max-width:600px;margin:0 auto;\">Restez informé des tendances et actualités du marché immobilier à [Ville] grâce à nos experts.</p>",
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000045c",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000045d",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "gap": "extended"
+              },
+              "elements": [
+                {
+                  "id": "00000446",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 6,
+                      "blur": 24,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.08)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_animation": "fadeInUp",
+                    "_animation_delay": 0
+                  },
+                  "elements": [
+                    {
+                      "id": "00000445",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Analyse marché immobilier [Ville] 2025 — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000447",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#C9A96E;padding:16px 20px 4px;\">Marché immobilier</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000448",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Immobilier à [Ville] : prix au m² et quartiers à suivre en 2025",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "20",
+                          "bottom": "0",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000449",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:15px;color:rgba(44,44,44,0.70);line-height:1.65;\">Analyse détaillée des tendances du marché local : où investir, quels secteurs progressent et quelles opportunités saisir avant la rentrée.</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "20",
+                          "bottom": "16",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000044a",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "rgba(26,46,74,0.10)",
+                        "weight": {
+                          "unit": "px",
+                          "size": 1
+                        },
+                        "gap": {
+                          "unit": "px",
+                          "size": 12
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000044b",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:13px;color:rgba(44,44,44,0.50);padding:12px 20px 20px;\">12 janvier 2025 &nbsp;&bull;&nbsp; <a href=\"#blog\" style=\"color:#1A2E4A;font-weight:600;text-decoration:none;\">Lire l’article →</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0000044d",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 6,
+                      "blur": 24,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.08)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_animation": "fadeInUp",
+                    "_animation_delay": 150
+                  },
+                  "elements": [
+                    {
+                      "id": "0000044c",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Conseils vendre son bien immobilier au meilleur prix — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 150,
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000044e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#C9A96E;padding:16px 20px 4px;\">Conseils vendeurs</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0000044f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "5 erreurs qui font baisser le prix de vente de votre bien immobilier",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "20",
+                          "bottom": "0",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000450",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:15px;color:rgba(44,44,44,0.70);line-height:1.65;\">Photos inadéquates, prix surévalué, home staging négligé : découvrez les pièges à éviter pour vendre vite et au juste prix.</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "20",
+                          "bottom": "16",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000451",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "rgba(26,46,74,0.10)",
+                        "weight": {
+                          "unit": "px",
+                          "size": 1
+                        },
+                        "gap": {
+                          "unit": "px",
+                          "size": 12
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000452",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:13px;color:rgba(44,44,44,0.50);padding:12px 20px 20px;\">28 février 2025 &nbsp;&bull;&nbsp; <a href=\"#blog\" style=\"color:#1A2E4A;font-weight:600;text-decoration:none;\">Lire l’article →</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "00000454",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "box_shadow_box_shadow_type": "yes",
+                    "box_shadow_box_shadow": {
+                      "horizontal": 0,
+                      "vertical": 6,
+                      "blur": 24,
+                      "spread": 0,
+                      "color": "rgba(26,46,74,0.08)",
+                      "position": "outset"
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_animation": "fadeInUp",
+                    "_animation_delay": 300
+                  },
+                  "elements": [
+                    {
+                      "id": "00000453",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "",
+                          "id": "",
+                          "alt": "Guide primo-accession achat immobilier [Ville] — Agence Prestige Immobilier"
+                        },
+                        "caption_source": "none",
+                        "_animation": "fadeInUp",
+                        "_animation_delay": 300,
+                        "image_border_radius": {
+                          "unit": "px",
+                          "top": "12",
+                          "right": "12",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000455",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#C9A96E;padding:16px 20px 4px;\">Guide acheteur</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000456",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Primo-accession : le guide complet pour acheter votre premier logement à [Ville]",
+                        "header_size": "h3",
+                        "align": "left",
+                        "title_color": "#1A2E4A",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Playfair Display",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "20",
+                          "bottom": "0",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000457",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:15px;color:rgba(44,44,44,0.70);line-height:1.65;\">PTZ, aide à l’accession, négociation, diagnostics : tout ce qu’il faut savoir avant de signer votre premier achat immobilier.</p>",
+                        "padding": {
+                          "unit": "px",
+                          "top": "8",
+                          "right": "20",
+                          "bottom": "16",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000458",
+                      "elType": "widget",
+                      "widgetType": "divider",
+                      "settings": {
+                        "color": "rgba(26,46,74,0.10)",
+                        "weight": {
+                          "unit": "px",
+                          "size": 1
+                        },
+                        "gap": {
+                          "unit": "px",
+                          "size": 12
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "00000459",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p style=\"font-family:Inter;font-size:13px;color:rgba(44,44,44,0.50);padding:12px 20px 20px;\">15 mars 2025 &nbsp;&bull;&nbsp; <a href=\"#blog\" style=\"color:#1A2E4A;font-weight:600;text-decoration:none;\">Lire l’article →</a></p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "0000045e",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000045f",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Voir tous nos articles",
+                "link": {
+                  "url": "#blog",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "align": "center",
+                "background_color": "#C9A96E",
+                "button_text_color": "#1A2E4A",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "35",
+                  "bottom": "15",
+                  "left": "35",
+                  "isLinked": false
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_cta",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "cta",
+        "background_background": "classic",
+        "background_color": "#C9A96E",
+        "padding": {
+          "unit": "px",
+          "top": "90",
+          "right": "0",
+          "bottom": "90",
+          "left": "0",
+          "isLinked": false
+        },
+        "layout": "boxed"
+      },
+      "elements": [
+        {
+          "id": "col_cta",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "00000460",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Votre projet immobilier commence ici",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 44
+                },
+                "typography_font_weight": "700",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "00000461",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-family:Inter;font-size:18px;color:rgba(255,255,255,0.92);max-width:560px;margin:0 auto;\">Nous sommes disponibles 6 j/7 pour répondre à toutes vos questions et vous accompagner sans engagement dans votre projet.</p>",
+                "_animation": "fadeIn"
+              },
+              "elements": []
+            },
+            {
+              "id": "00000462",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 20
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000463",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Prendre rendez-vous gratuitement",
+                "link": {
+                  "url": "#contact",
+                  "is_external": false,
+                  "nofollow": false
+                },
+                "align": "center",
+                "background_color": "#1A2E4A",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Inter",
+                "typography_font_weight": "600",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "35",
+                  "bottom": "15",
+                  "left": "35",
+                  "isLinked": false
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_footer",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "css_id": "footer",
+        "background_background": "classic",
+        "background_color": "#111B27",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "layout": "boxed",
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "col_footer_1",
+          "elType": "column",
+          "settings": {
+            "_column_size": 30,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "00000464",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "PRESTIGE IMMOBILIER",
+                "header_size": "h3",
+                "align": "left",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "typography_font_weight": "700",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 3
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000467",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 8
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000465",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);line-height:1.7;\">Votre partenaire immobilier de confiance à [Ville] depuis 2009. Expertise, proximité et résultats.</p>"
+              },
+              "elements": []
+            },
+            {
+              "id": "00000468",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 20
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 12
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "00000466",
+              "elType": "widget",
+              "widgetType": "social-icons",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "library": "fa-brands",
+                      "value": "fab fa-facebook-f"
+                    },
+                    "link": {
+                      "url": "https://facebook.com",
+                      "is_external": true
+                    },
+                    "social_icon_color": "custom",
+                    "icon_primary_color": "#C9A96E"
+                  },
+                  {
+                    "social_icon": {
+                      "library": "fa-brands",
+                      "value": "fab fa-instagram"
+                    },
+                    "link": {
+                      "url": "https://instagram.com",
+                      "is_external": true
+                    },
+                    "social_icon_color": "custom",
+                    "icon_primary_color": "#C9A96E"
+                  },
+                  {
+                    "social_icon": {
+                      "library": "fa-brands",
+                      "value": "fab fa-linkedin-in"
+                    },
+                    "link": {
+                      "url": "https://linkedin.com",
+                      "is_external": true
+                    },
+                    "social_icon_color": "custom",
+                    "icon_primary_color": "#C9A96E"
+                  }
+                ],
+                "icon_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "icon_spacing": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "shape": "circle",
+                "bg_color": "rgba(255,255,255,0.08)",
+                "align": "left"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "col_footer_2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "00000469",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-family:Playfair Display;font-size:15px;font-weight:700;color:#FFFFFF;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px;\">Navigation</p><ul style=\"list-style:none;padding:0;margin:0;\"><li style=\"margin-bottom:10px;\"><a href=\"#hero\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Accueil</a></li><li style=\"margin-bottom:10px;\"><a href=\"#biens\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Annonces</a></li><li style=\"margin-bottom:10px;\"><a href=\"#estimation\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Estimation</a></li><li style=\"margin-bottom:10px;\"><a href=\"#services\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Nos Services</a></li><li style=\"margin-bottom:10px;\"><a href=\"#about\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">L’Agence</a></li><li style=\"margin-bottom:10px;\"><a href=\"#contact\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Contact</a></li></ul>"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "col_footer_3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 20,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "0000046a",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-family:Playfair Display;font-size:15px;font-weight:700;color:#FFFFFF;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px;\">Nos Services</p><ul style=\"list-style:none;padding:0;margin:0;\"><li style=\"margin-bottom:10px;\"><a href=\"#services\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Vente de biens</a></li><li style=\"margin-bottom:10px;\"><a href=\"#services\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Achat immobilier</a></li><li style=\"margin-bottom:10px;\"><a href=\"#estimation\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Estimation gratuite</a></li><li style=\"margin-bottom:10px;\"><a href=\"#services\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Gestion locative</a></li><li style=\"margin-bottom:10px;\"><a href=\"#categories\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Programmes neufs</a></li><li style=\"margin-bottom:10px;\"><a href=\"#services\" style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);text-decoration:none;\">Conseil investissement</a></li></ul>"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "col_footer_4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 30,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "0000046b",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-family:Playfair Display;font-size:15px;font-weight:700;color:#FFFFFF;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px;\">Contact</p><p style=\"font-family:Inter;font-size:15px;color:rgba(255,255,255,0.60);line-height:2.1;\"><span style=\"color:#C9A96E;font-weight:600;\">Adresse</span><br>12 avenue du Parc, 00000 [Ville]<br><br><span style=\"color:#C9A96E;font-weight:600;\">Téléphone</span><br><a href=\"tel:+33400000000\" style=\"color:rgba(255,255,255,0.60);text-decoration:none;\">04 00 00 00 00</a><br><br><span style=\"color:#C9A96E;font-weight:600;\">Email</span><br><a href=\"mailto:contact@prestige-immobilier.fr\" style=\"color:rgba(255,255,255,0.60);text-decoration:none;\">contact@prestige-immobilier.fr</a><br><br><span style=\"color:#C9A96E;font-weight:600;\">Horaires</span><br>Lun–Sam : 9h…00 –…19h…00 &nbsp;|&nbsp; Dim : sur RDV</p>"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "col_footer_bottom",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "0000046c",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 20
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000046d",
+              "elType": "widget",
+              "widgetType": "divider",
+              "settings": {
+                "color": "rgba(255,255,255,0.08)",
+                "weight": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 0
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000046e",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 24
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 12
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000046f",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"font-family:Inter;font-size:13px;color:rgba(255,255,255,0.35);text-align:center;\">&copy; 2025 Prestige Immobilier — Tous droits réservés &nbsp;&bull;&nbsp; <a href=\"#\" style=\"color:rgba(255,255,255,0.35);text-decoration:none;\">Mentions légales</a> &nbsp;&bull;&nbsp; <a href=\"#\" style=\"color:rgba(255,255,255,0.35);text-decoration:none;\">Politique de confidentialité</a> &nbsp;&bull;&nbsp; Site réalisé par Prestige Digital</p>"
+              },
+              "elements": []
+            },
+            {
+              "id": "00000470",
+              "elType": "widget",
+              "widgetType": "spacer",
+              "settings": {
+                "space": {
+                  "unit": "px",
+                  "size": 24
+                },
+                "space_mobile": {
+                  "unit": "px",
+                  "size": 16
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
